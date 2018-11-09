@@ -1,3 +1,8 @@
-Welcome to the video-demo wiki!
+# How it works
 
-Documentation coming soon.
+DeepEmotion splits videos into frames and subsamples every 20th frame to detect emotions.
+
+It currently only supports single faces. Faces are detected using the Viola-Jones algorithm from OpenCV. 
+
+![video-demo_mid.gif](video-demo_mid.gif)
+
