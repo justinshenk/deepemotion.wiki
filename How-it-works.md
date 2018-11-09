@@ -1,4 +1,4 @@
-# How it works
+## How it works
 
 DeepEmotion uses [FER](https://github.com/justinshenk/fer) to
 
@@ -7,7 +7,7 @@ DeepEmotion uses [FER](https://github.com/justinshenk/fer) to
 * detect the (first) face
 * detect emotions with Peltarion REST API.
 
-It currently only supports single faces. Faces are detected using the Viola-Jones algorithm from OpenCV. 
+DeepEmotion currently only supports single faces. Faces are detected using the Viola-Jones algorithm from OpenCV. 
 
 ![video-demo_mid.gif](https://github.com/justinshenk/DeepEmotion/blob/master/video-demo_mid.gif)
 
