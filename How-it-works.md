@@ -1,6 +1,11 @@
 # How it works
 
-DeepEmotion splits videos into frames and subsamples every 20th frame to detect emotions.
+DeepEmotion uses [FER](https://github.com/justinshenk/fer) to
+
+* split videos into frames
+* subsample every 20th frame
+* detect the (first) face
+* detect emotions with Peltarion REST API.
 
 It currently only supports single faces. Faces are detected using the Viola-Jones algorithm from OpenCV. 
 
