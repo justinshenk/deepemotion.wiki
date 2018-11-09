@@ -3,7 +3,7 @@
 DeepEmotion uses [FER](https://github.com/justinshenk/fer) to
 
 * split videos into frames
-* subsample every 20th frame
+* subsample every 20th frame for the demo
 * detect the (first) face
 * detect emotions with Peltarion REST API.
 
