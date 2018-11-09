@@ -1,4 +1,4 @@
-## How it works
+## Facial Expression Recognition
 
 DeepEmotion uses [FER](https://github.com/justinshenk/fer) to
 
